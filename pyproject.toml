@@ -1,0 +1,16 @@
+[project]
+name = "llm-rag-agent-eval-harness"
+version = "0.1.0"
+description = "Production evaluation, tracing, and statistical benchmarking harness for RAG & tool-calling agents."
+requires-python = ">=3.11"
+dependencies = [
+    "arize-phoenix>=8.0.0",
+    "openinference-instrumentation-openai>=0.1.20",
+    "opentelemetry-sdk>=1.28.0",
+    "openai>=1.55.0",
+    "pydantic>=2.9.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.0.1",
+    "pytest>=8.3.0",
+]
+
